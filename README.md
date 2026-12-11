@@ -143,7 +143,7 @@ HuggingFace **BART** summarization served as a REST API with FastAPI, with pytes
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f0e0c?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shabam23)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-B85C2C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shubh-kr.github.io/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-1a4d3a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Shubh-kr/Shubh-kr/blob/main/ShubhamKumar_Resume_T.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-1a4d3a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Shubh-kr/Shubh-kr/blob/main/Shubham_Kumar_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-Reach%20Out-3a3830?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubham.mle@gmail.com)
 
 </div>
