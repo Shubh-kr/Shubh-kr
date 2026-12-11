@@ -1,75 +1,50 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=B85C2C&height=140&section=header&text=Shubham%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20LLMs%20%7C%20RAG%20%7C%20MLOps&descAlignY=70&descSize=16" width="100%" alt="Shubham Kumar, AI and Data Science Engineer"/>
+<a href="https://github.com/Shubh-kr"><img src="assets/header.svg" width="100%" alt="Shubham Kumar, AI and Data Science Engineer II at Deloitte. LLM agents, RAG, MLOps, healthcare and pharma. 8 years of production ML, Bengaluru, India."/></a>
 
-<!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Mono&size=16&pause=1000&color=B85C2C&center=true&vCenter=true&width=640&lines=Building+LLM+agents+and+RAG+pipelines+that+ship;8+years+of+production+ML+%7C+NLP+%7C+MLOps;Domain+depth+in+healthcare+and+pharma+analytics)](https://git.io/typing-svg)
+<a href="https://linkedin.com/in/shabam23"><img src="assets/link-linkedin.svg" height="32" alt="LinkedIn"/></a>&nbsp;
+<a href="https://shubh-kr.github.io/"><img src="assets/link-portfolio.svg" height="32" alt="Portfolio"/></a>&nbsp;
+<a href="https://github.com/Shubh-kr/Shubh-kr/blob/main/Shubham_Kumar_Resume.pdf"><img src="assets/link-resume.svg" height="32" alt="Resume"/></a>&nbsp;
+<a href="mailto:shubham.mle@gmail.com"><img src="assets/link-email.svg" height="32" alt="Email"/></a>
 
 </div>
 
----
-
-## 🧠 About Me
+## About
 
 **AI & Data Science Engineer II** at Deloitte · Bengaluru, India
 
 I build machine learning and LLM systems that make it to production: agentic workflows, RAG pipelines, and the MLOps that keeps them running on AWS and Dataiku. Most of my 8 years have been in healthcare and pharma, measuring what marketing actually moves.
 
-- 🧩 **Core:** ML, NLP, MLOps and GenAI, with a focus on **LLMs**, **RAG** and **LangChain** agents
-- 🔭 **Building now:** agentic analytics, where an LLM calls the modelling tools instead of only summarising them
-- 🌱 **Next up:** LLM fine-tuning
-- 📫 **Reach me:** [shubham.mle@gmail.com](mailto:shubham.mle@gmail.com)
+- **Core:** ML, NLP, MLOps and GenAI, with a focus on **LLMs**, **RAG** and **LangChain** agents
+- **Building now:** agentic analytics, where an LLM calls the modelling tools instead of only summarising them
+- **Next up:** LLM fine-tuning
+- **Reach me:** [shubham.mle@gmail.com](mailto:shubham.mle@gmail.com)
 
----
-
-## 📈 Selected Outcomes
+## Impact
 
 Production work from client delivery. Client names stay private.
 
-| Work | Result |
-|------|--------|
-| Recommendation and discount optimization engines, deployed with Dataiku MLOps | **+10%** profit margin, **+4.5%** sales |
-| Migration of analytical workflows from AWS to Dataiku | **29%** lower operating cost |
-| Predictive scoring pipeline on SageMaker and PySpark over 20M+ records | **2.47x** targeting precision |
-| Next Best Channel ML framework (Random Forest plus sequence optimization) | **+20%** accuracy, delivery cut from 8 to 4 weeks |
-| Agentic AI proofs of concept with LLMs to automate analytics | In progress |
+<div align="center">
 
----
+<img src="assets/impact-1.svg" width="400" alt="+10% profit margin, +4.5% sales. Recommendation and discount optimization engines, deployed with Dataiku MLOps."/>
+<img src="assets/impact-2.svg" width="400" alt="29% lower operating cost. Migration of analytical workflows from AWS to Dataiku."/>
+<img src="assets/impact-3.svg" width="400" alt="2.47x targeting precision. Predictive scoring pipeline on SageMaker and PySpark over 20M+ records."/>
+<img src="assets/impact-4.svg" width="400" alt="+20% accuracy, delivery cut from 8 to 4 weeks. Next Best Channel ML framework (Random Forest plus sequence optimization)."/>
 
-## 🚀 Featured Projects
+</div>
 
-<table>
-<tr>
-<td width="55%" valign="top">
+**In progress:** agentic AI proofs of concept with LLMs to automate analytics.
 
-### 💊 [pharma-mmm-agent](https://github.com/Shubh-kr/pharma-mmm-agent)
+## Featured
 
-An agentic **Marketing Mix Modelling** pipeline. A LangChain tool-calling agent (Claude or OpenAI) runs the modelling tools in order, and an LLM turns the results into a written brief.
+<div align="center">
 
-- Geometric adstock and Hill saturation transforms
-- Ridge and Bayesian (**PyMC**) MMM, plus a hierarchical model across 6 territories
-- **SLSQP** budget optimiser and scenario solvers
-- 9-tab Streamlit dashboard, Docker, GitHub Actions CI
+<a href="https://github.com/Shubh-kr/pharma-mmm-agent"><img src="assets/project-pharma-mmm-agent.svg" width="400" alt="pharma-mmm-agent: agentic Marketing Mix Modelling. A LangChain tool-calling agent (Claude or OpenAI) runs geometric adstock and Hill saturation, Ridge and Bayesian (PyMC) MMM with a hierarchical model across 6 territories, and an SLSQP budget optimiser, then writes the brief. 9-tab Streamlit dashboard, Docker, GitHub Actions CI. Runs on a synthetic vaccine campaign dataset that the repo generates."/></a>
+<a href="https://github.com/Shubh-kr/pharma-mmm-agent"><img src="https://github.com/Shubh-kr/pharma-mmm-agent/raw/main/assets/demo.gif" width="400" alt="pharma-mmm-agent dashboard demo"/></a>
 
-<sub>Runs on a synthetic vaccine campaign dataset that the repo generates.</sub>
+<a href="https://github.com/Shubh-kr/text-summarizer-api"><img src="assets/project-text-summarizer-api.svg" width="400" alt="text-summarizer-api: HuggingFace BART summarization served as a REST API with FastAPI, with pytest tests, a Dockerfile and GitHub Actions CI."/></a>
 
-`LangChain` `PyMC` `SciPy` `Streamlit` `Docker`
-
-</td>
-<td width="45%" valign="top">
-
-<a href="https://github.com/Shubh-kr/pharma-mmm-agent"><img src="https://github.com/Shubh-kr/pharma-mmm-agent/raw/main/assets/demo.gif" width="100%" alt="pharma-mmm-agent dashboard demo"/></a>
-
-</td>
-</tr>
-</table>
-
-### ✂️ [text-summarizer-api](https://github.com/Shubh-kr/text-summarizer-api)
-
-HuggingFace **BART** summarization served as a REST API with FastAPI, with pytest tests, a Dockerfile and GitHub Actions CI.
-
-`FastAPI` `Transformers` `Docker` `pytest`
+</div>
 
 <details>
 <summary><b>More repos</b> (EDA, explainability, NLP and classic ML)</summary>
@@ -86,73 +61,22 @@ HuggingFace **BART** summarization served as a REST API with FastAPI, with pytes
 
 </details>
 
----
-
-## 🛠 Tech Stack
-
-**GenAI & LLMs**  
-![LangChain](https://img.shields.io/badge/LangChain-B85C2C?style=flat-square&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-B85C2C?style=flat-square&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG%20Pipelines-B85C2C?style=flat-square&logoColor=white)
-![Vector DBs](https://img.shields.io/badge/Vector%20DBs-B85C2C?style=flat-square&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-B85C2C?style=flat-square&logo=openai&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-B85C2C?style=flat-square&logo=huggingface&logoColor=white)
-![BERT](https://img.shields.io/badge/BERT-B85C2C?style=flat-square&logoColor=white)
-
-**Machine Learning**  
-![Python](https://img.shields.io/badge/Python-0f0e0c?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0f0e0c?style=flat-square&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-0f0e0c?style=flat-square&logoColor=white)
-![PyMC](https://img.shields.io/badge/PyMC-0f0e0c?style=flat-square&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0f0e0c?style=flat-square&logo=tensorflow&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-0f0e0c?style=flat-square&logo=apachespark&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0f0e0c?style=flat-square&logo=postgresql&logoColor=white)
-
-**MLOps & Cloud**  
-![AWS](https://img.shields.io/badge/AWS%20SageMaker-1a4d3a?style=flat-square&logo=amazonaws&logoColor=white)
-![Dataiku](https://img.shields.io/badge/Dataiku-1a4d3a?style=flat-square&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-1a4d3a?style=flat-square&logo=databricks&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1a4d3a?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-1a4d3a?style=flat-square&logo=kubernetes&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-1a4d3a?style=flat-square&logo=mlflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-1a4d3a?style=flat-square&logo=fastapi&logoColor=white)
-
-**Measurement & Explainability**  
-![Causal Inference](https://img.shields.io/badge/Causal%20Inference-3a3830?style=flat-square&logoColor=white)
-![MMM](https://img.shields.io/badge/Marketing%20Mix%20Modelling-3a3830?style=flat-square&logoColor=white)
-![MTA](https://img.shields.io/badge/Multi--Touch%20Attribution-3a3830?style=flat-square&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-3a3830?style=flat-square&logoColor=white)
-![LIME](https://img.shields.io/badge/LIME-3a3830?style=flat-square&logoColor=white)
-![DALEX](https://img.shields.io/badge/DALEX-3a3830?style=flat-square&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-3a3830?style=flat-square&logo=powerbi&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Shubh-kr&show_icons=true&theme=graywhite&hide_border=true&title_color=B85C2C&icon_color=B85C2C&text_color=3a3830&bg_color=f7f4ef" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubh-kr&layout=compact&theme=graywhite&hide_border=true&title_color=B85C2C&text_color=3a3830&bg_color=f7f4ef" alt="Top languages"/>
-</div>
-
----
-
-## 🌐 Let's Connect
+## Tech stack
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f0e0c?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shabam23)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-B85C2C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shubh-kr.github.io/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-1a4d3a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Shubh-kr/Shubh-kr/blob/main/Shubham_Kumar_Resume.pdf)
-[![Email](https://img.shields.io/badge/Email-Reach%20Out-3a3830?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubham.mle@gmail.com)
+<img src="assets/stack-genai.svg" width="400" alt="GenAI and LLMs: LangChain, CrewAI, RAG pipelines, Vector DBs, OpenAI, HuggingFace, BERT"/>
+<img src="assets/stack-ml.svg" width="400" alt="Machine learning: Python, scikit-learn, XGBoost, PyMC, TensorFlow, PySpark, SQL"/>
+<img src="assets/stack-mlops.svg" width="400" alt="MLOps and cloud: AWS SageMaker, Dataiku, Databricks, Docker, Kubernetes, MLflow, FastAPI"/>
+<img src="assets/stack-measurement.svg" width="400" alt="Measurement and explainability: Causal Inference, Marketing Mix Modelling, Multi-Touch Attribution, SHAP, LIME, DALEX, Power BI"/>
 
 </div>
 
----
+## Activity
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=B85C2C&height=80&section=footer" width="100%" alt=""/>
 
-*"Data is a story waiting to be told. I build the models that make it speak."* 🎯
+<img src="assets/stats.svg" width="400" alt="GitHub activity: public repos, stars earned, forks and followers"/>
+<img src="assets/languages.svg" width="400" alt="Top languages by repository"/>
 
 </div>

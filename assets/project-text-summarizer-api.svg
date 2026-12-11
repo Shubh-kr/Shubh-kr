@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195" role="img" aria-label="text-summarizer-api: HuggingFace BART summarization served as a REST API with FastAPI, with pytest tests, a Dockerfile and GitHub Actions CI.">
+<title>text-summarizer-api: HuggingFace BART summarization served as a REST API with FastAPI, with pytest tests, a Dockerfile and GitHub Actions CI.</title>
+<rect x="0.5" y="0.5" width="399" height="194" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">text-summarizer-api</text>
+<text x="24" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">HuggingFace BART summarization served as a</text>
+<text x="24" y="97" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">REST API with FastAPI, with pytest tests, a</text>
+<text x="24" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">Dockerfile and GitHub Actions CI.</text>
+<rect x="24" y="149" width="71" height="22" rx="11" fill="none" stroke="#2dd4bf"/>
+<text x="34" y="164" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#2dd4bf" text-anchor="start">FastAPI</text>
+<rect x="103.24000000000001" y="149" width="108" height="22" rx="11" fill="none" stroke="#30363d"/>
+<text x="113" y="164" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9" text-anchor="start">Transformers</text>
+<rect x="219.08" y="149" width="64" height="22" rx="11" fill="none" stroke="#30363d"/>
+<text x="229" y="164" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9" text-anchor="start">Docker</text>
+<rect x="291.0" y="149" width="64" height="22" rx="11" fill="none" stroke="#30363d"/>
+<text x="301" y="164" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9" text-anchor="start">pytest</text>
+</svg>
