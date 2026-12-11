@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="174" viewBox="0 0 400 174" role="img" aria-label="MLOps &amp; cloud: AWS SageMaker, Dataiku, Databricks, Docker, Kubernetes, MLflow, FastAPI">
+<title>MLOps &amp; cloud: AWS SageMaker, Dataiku, Databricks, Docker, Kubernetes, MLflow, FastAPI</title>
+<rect x="0.5" y="0.5" width="399" height="173" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="40" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#2dd4bf" text-anchor="start">MLOps &amp; cloud</text>
+<rect x="24" y="58" width="117" height="26" rx="6" fill="#161b22"/>
+<text x="35" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">AWS SageMaker</text>
+<rect x="148.64000000000001" y="58" width="73" height="26" rx="6" fill="#161b22"/>
+<text x="159" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">Dataiku</text>
+<rect x="229.60000000000002" y="58" width="95" height="26" rx="6" fill="#161b22"/>
+<text x="240" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">Databricks</text>
+<rect x="24" y="92" width="66" height="26" rx="6" fill="#161b22"/>
+<text x="35" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">Docker</text>
+<rect x="97.68" y="92" width="95" height="26" rx="6" fill="#161b22"/>
+<text x="108" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">Kubernetes</text>
+<rect x="200.48000000000002" y="92" width="66" height="26" rx="6" fill="#161b22"/>
+<text x="211" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">MLflow</text>
+<rect x="274.16" y="92" width="73" height="26" rx="6" fill="#161b22"/>
+<text x="285" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">FastAPI</text>
+</svg>

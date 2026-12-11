@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="174" viewBox="0 0 400 174" role="img" aria-label="Measurement &amp; explainability: Causal inference, Marketing mix modelling, Multi-touch attribution, SHAP, LIME, DALEX, Power BI">
+<title>Measurement &amp; explainability: Causal inference, Marketing mix modelling, Multi-touch attribution, SHAP, LIME, DALEX, Power BI</title>
+<rect x="0.5" y="0.5" width="399" height="173" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="40" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#2dd4bf" text-anchor="start">Measurement &amp; explainability</text>
+<rect x="24" y="58" width="138" height="26" rx="6" fill="#161b22"/>
+<text x="35" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">Causal inference</text>
+<rect x="170.48000000000002" y="58" width="189" height="26" rx="6" fill="#161b22"/>
+<text x="181" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">Marketing mix modelling</text>
+<rect x="24" y="92" width="189" height="26" rx="6" fill="#161b22"/>
+<text x="35" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">Multi-touch attribution</text>
+<rect x="221.44000000000003" y="92" width="51" height="26" rx="6" fill="#161b22"/>
+<text x="232" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">SHAP</text>
+<rect x="280.56000000000006" y="92" width="51" height="26" rx="6" fill="#161b22"/>
+<text x="291" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">LIME</text>
+<rect x="24" y="126" width="58" height="26" rx="6" fill="#161b22"/>
+<text x="35" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">DALEX</text>
+<rect x="90.4" y="126" width="80" height="26" rx="6" fill="#161b22"/>
+<text x="101" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">Power BI</text>
+</svg>

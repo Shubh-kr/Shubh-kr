@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="174" viewBox="0 0 400 174" role="img" aria-label="Machine learning: Python, scikit-learn, XGBoost, PyMC, TensorFlow, PySpark, SQL">
+<title>Machine learning: Python, scikit-learn, XGBoost, PyMC, TensorFlow, PySpark, SQL</title>
+<rect x="0.5" y="0.5" width="399" height="173" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="40" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#2dd4bf" text-anchor="start">Machine learning</text>
+<rect x="24" y="58" width="66" height="26" rx="6" fill="#161b22"/>
+<text x="35" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">Python</text>
+<rect x="97.68" y="58" width="109" height="26" rx="6" fill="#161b22"/>
+<text x="108" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">scikit-learn</text>
+<rect x="215.04000000000002" y="58" width="73" height="26" rx="6" fill="#161b22"/>
+<text x="226" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">XGBoost</text>
+<rect x="296.0" y="58" width="51" height="26" rx="6" fill="#161b22"/>
+<text x="307" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">PyMC</text>
+<rect x="24" y="92" width="95" height="26" rx="6" fill="#161b22"/>
+<text x="35" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">TensorFlow</text>
+<rect x="126.80000000000001" y="92" width="73" height="26" rx="6" fill="#161b22"/>
+<text x="137" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">PySpark</text>
+<rect x="207.76000000000002" y="92" width="44" height="26" rx="6" fill="#161b22"/>
+<text x="218" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#f0f6fc" text-anchor="start">SQL</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="214" viewBox="0 0 400 214" role="img" aria-label="GitHub activity: 21 public repos, 4 stars earned, 14 forks of my repos, 17 followers">
+<title>GitHub activity: 21 public repos, 4 stars earned, 14 forks of my repos, 17 followers</title>
+<rect x="0.5" y="0.5" width="399" height="213" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="40" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#2dd4bf" text-anchor="start">GitHub activity</text>
+<rect x="24" y="62" width="172" height="56" rx="8" fill="#161b22"/>
+<text x="38" y="90" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start">21</text>
+<text x="38" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e" text-anchor="start">Public repos</text>
+<rect x="204" y="62" width="172" height="56" rx="8" fill="#161b22"/>
+<text x="218" y="90" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start">4</text>
+<text x="218" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e" text-anchor="start">Stars earned</text>
+<rect x="24" y="128" width="172" height="56" rx="8" fill="#161b22"/>
+<text x="38" y="156" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start">14</text>
+<text x="38" y="174" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e" text-anchor="start">Forks of my repos</text>
+<rect x="204" y="128" width="172" height="56" rx="8" fill="#161b22"/>
+<text x="218" y="156" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start">17</text>
+<text x="218" y="174" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e" text-anchor="start">Followers</text>
+<text x="24" y="200" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b949e" text-anchor="start">Refreshed daily by a GitHub Action</text>
+</svg>
