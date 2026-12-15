@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="330" viewBox="0 0 400 330" role="img" aria-label="readmission-risk-ml: hospital readmission risk, built end to end. Leakage-safe training split by patient on about 100k UCI diabetic encounters, a calibrated gradient boosting model with a report for every run, FastAPI model and sign-in services, a Streamlit web app, Docker Compose and a weekly drift check. Live demo on Render. Honest result: 0.682 ROC AUC against 0.678 for a logistic regression baseline.">
+<title>readmission-risk-ml: hospital readmission risk, built end to end. Leakage-safe training split by patient on about 100k UCI diabetic encounters, a calibrated gradient boosting model with a report for every run, FastAPI model and sign-in services, a Streamlit web app, Docker Compose and a weekly drift check. Live demo on Render. Honest result: 0.682 ROC AUC against 0.678 for a logistic regression baseline.</title>
+<rect x="0.5" y="0.5" width="399" height="329" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">readmission-risk-ml</text>
+<text x="24" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">Hospital readmission risk, built end to end.</text>
+<text x="24" y="97" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">Leakage-safe training split by patient on</text>
+<text x="24" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">~100k UCI diabetic encounters, a calibrated</text>
+<text x="24" y="139" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">model with a report for every run, FastAPI</text>
+<text x="24" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">model and sign-in services, a Streamlit web</text>
+<text x="24" y="181" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">app, Docker Compose and a weekly drift</text>
+<text x="24" y="202" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">check. Live demo on Render. Honest result:</text>
+<text x="24" y="223" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#c9d1d9" text-anchor="start">0.682 ROC AUC vs 0.678 for a linear baseline.</text>
+<rect x="24" y="254" width="106" height="22" rx="11" fill="none" stroke="#2dd4bf"/>
+<text x="34" y="269" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#2dd4bf" text-anchor="start">scikit-learn</text>
+<rect x="138" y="254" width="70" height="22" rx="11" fill="none" stroke="#30363d"/>
+<text x="148" y="269" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9" text-anchor="start">FastAPI</text>
+<rect x="216" y="254" width="85" height="22" rx="11" fill="none" stroke="#30363d"/>
+<text x="226" y="269" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9" text-anchor="start">Streamlit</text>
+<rect x="309" y="254" width="63" height="22" rx="11" fill="none" stroke="#30363d"/>
+<text x="319" y="269" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9" text-anchor="start">Docker</text>
+<rect x="24" y="284" width="63" height="22" rx="11" fill="none" stroke="#30363d"/>
+<text x="34" y="299" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9" text-anchor="start">MLflow</text>
+<rect x="95" y="284" width="63" height="22" rx="11" fill="none" stroke="#30363d"/>
+<text x="105" y="299" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9" text-anchor="start">Optuna</text>
+<rect x="166" y="284" width="49" height="22" rx="11" fill="none" stroke="#30363d"/>
+<text x="176" y="299" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9" text-anchor="start">SHAP</text>
+</svg>

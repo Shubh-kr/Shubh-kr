@@ -9,6 +9,21 @@
 
 </div>
 
+## Latest project
+
+<div align="center">
+
+<a href="https://github.com/Shubh-kr/readmission-risk-ml"><img src="assets/project-readmission-risk-ml.svg" width="400" alt="readmission-risk-ml: hospital readmission risk, built end to end. Leakage-safe training split by patient on about 100k UCI diabetic encounters, a calibrated gradient boosting model with a report for every run, FastAPI model and sign-in services, a Streamlit web app, Docker Compose and a weekly drift check. Live demo on Render. Honest result: 0.682 ROC AUC against 0.678 for a logistic regression baseline."/></a>
+
+<a href="https://github.com/Shubh-kr/readmission-risk-ml"><b>Repo</b></a> ·
+<a href="https://readmission-web.onrender.com/"><b>Live demo</b></a> ·
+<a href="https://shubh-kr.github.io/readmission-risk-ml/">Run report</a> ·
+<a href="https://shubh-kr.github.io/readmission-risk-ml/drift/">Weekly drift check</a>
+
+<sub>The demo runs on a free host that sleeps when idle, so the first visit can take about a minute. Scoring a patient needs a demo sign-in.</sub>
+
+</div>
+
 ## About
 
 **AI & Data Science Engineer II** at Deloitte · Bengaluru, India
