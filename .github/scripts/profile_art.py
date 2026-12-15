@@ -152,7 +152,7 @@ def dashboard(c, weeks, stats):
     b = '<defs/>\n' + frame(W, H, c)
     b += ('<g class="later">'
           + t(gx, 34, 'contributions · last 12 months', 13, c['acc'], mono=True)
-          + f'<circle cx="{W - 186}" cy="30" r="5" fill="{c["grid"][2]}">'
+          + f'<circle cx="{W - 214}" cy="30" r="5" fill="{c["grid"][2]}">'
             f'<animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>'
           + t(W - 40, 34, 'live · updated daily', 13, c['muted'], mono=True, anchor='end') + '</g>\n')
     b += '<g class="later" style="animation-delay:.1s">\n'
@@ -165,7 +165,7 @@ def dashboard(c, weeks, stats):
                   f'width="{cell}" height="{cell}" rx="2" fill="{fill}"/>\n')
     b += '</g>\n'
     ty = 170
-    tiles = [(f'{stats["total"]:,}', 'contributions, last year'), (str(stats['repos']), 'public repos'),
+    tiles = [(f"{stats['total']:,}", "contributions"), (str(stats['repos']), 'public repos'),
              (str(stats['followers']), 'followers')]
     for i, (v, label) in enumerate(tiles):
         x = 40 + i * 140
