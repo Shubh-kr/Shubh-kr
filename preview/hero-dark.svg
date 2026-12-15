@@ -1,86 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-label="Shubham Kumar, AI and Data Science Engineer II at Deloitte. LLM agents, RAG, MLOps, healthcare and pharma AI. 8 years in production ML, Bengaluru, India.">
 <title>Shubham Kumar, AI and Data Science Engineer II at Deloitte. LLM agents, RAG, MLOps, healthcare and pharma AI. 8 years in production ML, Bengaluru, India.</title>
-<style>.fade{opacity:0;animation:in .8s ease-out forwards}.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.later{opacity:0;animation:in .6s ease-out forwards}.node{animation:pulse 3.2s ease-in-out infinite}.sig{stroke-dasharray:10 190;stroke-dashoffset:200;animation:flow 2.6s linear infinite}.halo{animation:breathe 7s ease-in-out infinite;transform-origin:640px 130px}@keyframes in{to{opacity:1}}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}@keyframes flow{to{stroke-dashoffset:0}}@keyframes breathe{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}.fade{opacity:1!important}.later{opacity:1!important}}</style>
+<style>.fade{opacity:0;animation:in .8s ease-out forwards}.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.later{opacity:0;animation:in .6s ease-out forwards}.node{animation:pulse 3.2s ease-in-out infinite}.sig{stroke-dasharray:10 190;stroke-dashoffset:200;animation:flow 2.6s linear infinite}.halo{animation:breathe 7s ease-in-out infinite;transform-origin:680px 130px}@keyframes in{to{opacity:1}}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}@keyframes flow{to{stroke-dashoffset:0}}@keyframes breathe{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}.fade{opacity:1!important}.later{opacity:1!important}}</style>
 <defs><radialGradient id="g" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.22"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient><linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#58a6ff"/></linearGradient></defs>
 <rect x="0.5" y="0.5" width="839" height="259" rx="12" fill="#0d1117" stroke="#30363d"/>
-<ellipse class="halo" cx="640" cy="130" rx="230" ry="130" fill="url(#g)"/>
-<line x1="520" y1="60" x2="610" y2="45" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="60" x2="610" y2="45" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.39s"/>
-<line x1="520" y1="60" x2="610" y2="92" stroke="#30363d" stroke-width="1"/>
-<line x1="520" y1="60" x2="610" y2="140" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="60" x2="610" y2="140" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.39s"/>
-<line x1="520" y1="60" x2="610" y2="188" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="60" x2="610" y2="188" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.15s"/>
-<line x1="520" y1="60" x2="610" y2="235" stroke="#30363d" stroke-width="1"/>
-<line x1="520" y1="110" x2="610" y2="45" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="110" x2="610" y2="45" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.13s"/>
-<line x1="520" y1="110" x2="610" y2="92" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="110" x2="610" y2="92" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.24s"/>
-<line x1="520" y1="110" x2="610" y2="140" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="110" x2="610" y2="140" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.15s"/>
-<line x1="520" y1="110" x2="610" y2="188" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="110" x2="610" y2="188" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.58s"/>
-<line x1="520" y1="110" x2="610" y2="235" stroke="#30363d" stroke-width="1"/>
-<line x1="520" y1="160" x2="610" y2="45" stroke="#30363d" stroke-width="1"/>
-<line x1="520" y1="160" x2="610" y2="92" stroke="#30363d" stroke-width="1"/>
-<line x1="520" y1="160" x2="610" y2="140" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="160" x2="610" y2="140" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.54s"/>
-<line x1="520" y1="160" x2="610" y2="188" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="160" x2="610" y2="188" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.23s"/>
-<line x1="520" y1="160" x2="610" y2="235" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="160" x2="610" y2="235" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.38s"/>
-<line x1="520" y1="210" x2="610" y2="45" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="210" x2="610" y2="45" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.80s"/>
-<line x1="520" y1="210" x2="610" y2="92" stroke="#30363d" stroke-width="1"/>
-<line x1="520" y1="210" x2="610" y2="140" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="210" x2="610" y2="140" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.51s"/>
-<line x1="520" y1="210" x2="610" y2="188" stroke="#30363d" stroke-width="1"/>
-<line x1="520" y1="210" x2="610" y2="235" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="520" y1="210" x2="610" y2="235" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.42s"/>
-<line x1="610" y1="45" x2="700" y2="85" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="610" y1="45" x2="700" y2="85" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.15s"/>
-<line x1="610" y1="45" x2="700" y2="130" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="610" y1="45" x2="700" y2="130" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.77s"/>
-<line x1="610" y1="45" x2="700" y2="175" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="610" y1="45" x2="700" y2="175" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.82s"/>
-<line x1="610" y1="92" x2="700" y2="85" stroke="#30363d" stroke-width="1"/>
-<line x1="610" y1="92" x2="700" y2="130" stroke="#30363d" stroke-width="1"/>
-<line x1="610" y1="92" x2="700" y2="175" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="610" y1="92" x2="700" y2="175" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.07s"/>
-<line x1="610" y1="140" x2="700" y2="85" stroke="#30363d" stroke-width="1"/>
-<line x1="610" y1="140" x2="700" y2="130" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="610" y1="140" x2="700" y2="130" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.49s"/>
-<line x1="610" y1="140" x2="700" y2="175" stroke="#30363d" stroke-width="1"/>
-<line x1="610" y1="188" x2="700" y2="85" stroke="#30363d" stroke-width="1"/>
-<line x1="610" y1="188" x2="700" y2="130" stroke="#30363d" stroke-width="1"/>
-<line x1="610" y1="188" x2="700" y2="175" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="610" y1="188" x2="700" y2="175" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.55s"/>
-<line x1="610" y1="235" x2="700" y2="85" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="610" y1="235" x2="700" y2="85" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.09s"/>
-<line x1="610" y1="235" x2="700" y2="130" stroke="#30363d" stroke-width="1"/>
-<line x1="610" y1="235" x2="700" y2="175" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="610" y1="235" x2="700" y2="175" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.27s"/>
-<line x1="700" y1="85" x2="780" y2="130" stroke="#30363d" stroke-width="1"/>
-<line class="sig" x1="700" y1="85" x2="780" y2="130" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.74s"/>
-<line x1="700" y1="130" x2="780" y2="130" stroke="#30363d" stroke-width="1"/>
-<line x1="700" y1="175" x2="780" y2="130" stroke="#30363d" stroke-width="1"/>
-<circle cx="520" cy="60" r="5" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="520" cy="60" r="2" fill="#2dd4bf" style="animation-delay:0.00s"/>
-<circle cx="520" cy="110" r="5" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="520" cy="110" r="2" fill="#2dd4bf" style="animation-delay:0.25s"/>
-<circle cx="520" cy="160" r="5" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="520" cy="160" r="2" fill="#2dd4bf" style="animation-delay:0.50s"/>
-<circle cx="520" cy="210" r="5" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="520" cy="210" r="2" fill="#2dd4bf" style="animation-delay:0.75s"/>
-<circle cx="610" cy="45" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="610" cy="45" r="2" fill="#58a6ff" style="animation-delay:0.40s"/>
-<circle cx="610" cy="92" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="610" cy="92" r="2" fill="#58a6ff" style="animation-delay:0.65s"/>
-<circle cx="610" cy="140" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="610" cy="140" r="2" fill="#58a6ff" style="animation-delay:0.90s"/>
-<circle cx="610" cy="188" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="610" cy="188" r="2" fill="#58a6ff" style="animation-delay:1.15s"/>
-<circle cx="610" cy="235" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="610" cy="235" r="2" fill="#58a6ff" style="animation-delay:1.40s"/>
-<circle cx="700" cy="85" r="5" fill="#0d1117" stroke="#a371f7" stroke-width="2"/><circle class="node" cx="700" cy="85" r="2" fill="#a371f7" style="animation-delay:0.80s"/>
-<circle cx="700" cy="130" r="5" fill="#0d1117" stroke="#a371f7" stroke-width="2"/><circle class="node" cx="700" cy="130" r="2" fill="#a371f7" style="animation-delay:1.05s"/>
-<circle cx="700" cy="175" r="5" fill="#0d1117" stroke="#a371f7" stroke-width="2"/><circle class="node" cx="700" cy="175" r="2" fill="#a371f7" style="animation-delay:1.30s"/>
-<circle cx="780" cy="130" r="7" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="780" cy="130" r="3" fill="#2dd4bf" style="animation-delay:1.20s"/>
+<ellipse class="halo" cx="680" cy="130" rx="230" ry="130" fill="url(#g)"/>
+<line x1="565" y1="60" x2="645" y2="45" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="60" x2="645" y2="45" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.39s"/>
+<line x1="565" y1="60" x2="645" y2="92" stroke="#30363d" stroke-width="1"/>
+<line x1="565" y1="60" x2="645" y2="140" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="60" x2="645" y2="140" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.39s"/>
+<line x1="565" y1="60" x2="645" y2="188" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="60" x2="645" y2="188" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.15s"/>
+<line x1="565" y1="60" x2="645" y2="235" stroke="#30363d" stroke-width="1"/>
+<line x1="565" y1="110" x2="645" y2="45" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="110" x2="645" y2="45" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.13s"/>
+<line x1="565" y1="110" x2="645" y2="92" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="110" x2="645" y2="92" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.24s"/>
+<line x1="565" y1="110" x2="645" y2="140" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="110" x2="645" y2="140" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.15s"/>
+<line x1="565" y1="110" x2="645" y2="188" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="110" x2="645" y2="188" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.58s"/>
+<line x1="565" y1="110" x2="645" y2="235" stroke="#30363d" stroke-width="1"/>
+<line x1="565" y1="160" x2="645" y2="45" stroke="#30363d" stroke-width="1"/>
+<line x1="565" y1="160" x2="645" y2="92" stroke="#30363d" stroke-width="1"/>
+<line x1="565" y1="160" x2="645" y2="140" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="160" x2="645" y2="140" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.54s"/>
+<line x1="565" y1="160" x2="645" y2="188" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="160" x2="645" y2="188" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.23s"/>
+<line x1="565" y1="160" x2="645" y2="235" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="160" x2="645" y2="235" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.38s"/>
+<line x1="565" y1="210" x2="645" y2="45" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="210" x2="645" y2="45" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.80s"/>
+<line x1="565" y1="210" x2="645" y2="92" stroke="#30363d" stroke-width="1"/>
+<line x1="565" y1="210" x2="645" y2="140" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="210" x2="645" y2="140" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.51s"/>
+<line x1="565" y1="210" x2="645" y2="188" stroke="#30363d" stroke-width="1"/>
+<line x1="565" y1="210" x2="645" y2="235" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="565" y1="210" x2="645" y2="235" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.42s"/>
+<line x1="645" y1="45" x2="725" y2="85" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="645" y1="45" x2="725" y2="85" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.15s"/>
+<line x1="645" y1="45" x2="725" y2="130" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="645" y1="45" x2="725" y2="130" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.77s"/>
+<line x1="645" y1="45" x2="725" y2="175" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="645" y1="45" x2="725" y2="175" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-0.82s"/>
+<line x1="645" y1="92" x2="725" y2="85" stroke="#30363d" stroke-width="1"/>
+<line x1="645" y1="92" x2="725" y2="130" stroke="#30363d" stroke-width="1"/>
+<line x1="645" y1="92" x2="725" y2="175" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="645" y1="92" x2="725" y2="175" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.07s"/>
+<line x1="645" y1="140" x2="725" y2="85" stroke="#30363d" stroke-width="1"/>
+<line x1="645" y1="140" x2="725" y2="130" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="645" y1="140" x2="725" y2="130" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.49s"/>
+<line x1="645" y1="140" x2="725" y2="175" stroke="#30363d" stroke-width="1"/>
+<line x1="645" y1="188" x2="725" y2="85" stroke="#30363d" stroke-width="1"/>
+<line x1="645" y1="188" x2="725" y2="130" stroke="#30363d" stroke-width="1"/>
+<line x1="645" y1="188" x2="725" y2="175" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="645" y1="188" x2="725" y2="175" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-2.55s"/>
+<line x1="645" y1="235" x2="725" y2="85" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="645" y1="235" x2="725" y2="85" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.09s"/>
+<line x1="645" y1="235" x2="725" y2="130" stroke="#30363d" stroke-width="1"/>
+<line x1="645" y1="235" x2="725" y2="175" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="645" y1="235" x2="725" y2="175" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.27s"/>
+<line x1="725" y1="85" x2="795" y2="130" stroke="#30363d" stroke-width="1"/>
+<line class="sig" x1="725" y1="85" x2="795" y2="130" pathLength="200" stroke="url(#edge)" stroke-width="2" stroke-linecap="round" style="animation-delay:-1.74s"/>
+<line x1="725" y1="130" x2="795" y2="130" stroke="#30363d" stroke-width="1"/>
+<line x1="725" y1="175" x2="795" y2="130" stroke="#30363d" stroke-width="1"/>
+<circle cx="565" cy="60" r="5" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="565" cy="60" r="2" fill="#2dd4bf" style="animation-delay:0.00s"/>
+<circle cx="565" cy="110" r="5" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="565" cy="110" r="2" fill="#2dd4bf" style="animation-delay:0.25s"/>
+<circle cx="565" cy="160" r="5" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="565" cy="160" r="2" fill="#2dd4bf" style="animation-delay:0.50s"/>
+<circle cx="565" cy="210" r="5" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="565" cy="210" r="2" fill="#2dd4bf" style="animation-delay:0.75s"/>
+<circle cx="645" cy="45" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="645" cy="45" r="2" fill="#58a6ff" style="animation-delay:0.40s"/>
+<circle cx="645" cy="92" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="645" cy="92" r="2" fill="#58a6ff" style="animation-delay:0.65s"/>
+<circle cx="645" cy="140" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="645" cy="140" r="2" fill="#58a6ff" style="animation-delay:0.90s"/>
+<circle cx="645" cy="188" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="645" cy="188" r="2" fill="#58a6ff" style="animation-delay:1.15s"/>
+<circle cx="645" cy="235" r="5" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><circle class="node" cx="645" cy="235" r="2" fill="#58a6ff" style="animation-delay:1.40s"/>
+<circle cx="725" cy="85" r="5" fill="#0d1117" stroke="#a371f7" stroke-width="2"/><circle class="node" cx="725" cy="85" r="2" fill="#a371f7" style="animation-delay:0.80s"/>
+<circle cx="725" cy="130" r="5" fill="#0d1117" stroke="#a371f7" stroke-width="2"/><circle class="node" cx="725" cy="130" r="2" fill="#a371f7" style="animation-delay:1.05s"/>
+<circle cx="725" cy="175" r="5" fill="#0d1117" stroke="#a371f7" stroke-width="2"/><circle class="node" cx="725" cy="175" r="2" fill="#a371f7" style="animation-delay:1.30s"/>
+<circle cx="795" cy="130" r="7" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/><circle class="node" cx="795" cy="130" r="3" fill="#2dd4bf" style="animation-delay:1.20s"/>
 <g class="fade" style="animation-delay:.1s"><text x="40" y="58" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#2dd4bf" text-anchor="start">~/shubh-kr $ whoami</text></g>
 <g class="rise" style="animation-delay:.35s"><text x="38" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="48" font-weight="700" fill="#f0f6fc" text-anchor="start">Shubham Kumar</text></g>
 <clipPath id="tyr"><rect x="38" y="126" width="0" height="30"><animate attributeName="width" from="0" to="432" begin="1.0s" dur="1.4s" fill="freeze" calcMode="discrete" values="0;11;22;32;43;54;65;76;86;97;108;119;130;140;151;162;173;184;194;205;216;227;238;248;259;270;281;292;302;313;324;335;346;356;367;378;389;400;410;421;432"/></rect></clipPath>
 <g clip-path="url(#tyr)"><text x="40" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="20" fill="#c9d1d9" text-anchor="start">AI &amp; Data Science Engineer II · Deloitte</text></g>
-<g class="later" style="animation-delay:2.5s"><text x="40" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#8b949e" text-anchor="start">LLM agents · RAG · MLOps · healthcare and pharma AI</text></g>
-<g class="later" style="animation-delay:2.9s"><rect x="40" y="208" width="150" height="28" rx="14" fill="none" stroke="#2dd4bf"/><text x="115" y="227" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#2dd4bf" text-anchor="middle"><tspan font-weight="700">8 yrs</tspan> production ML</text><rect x="200" y="208" width="150" height="28" rx="14" fill="none" stroke="#30363d"/><text x="275" y="227" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#c9d1d9" text-anchor="middle">Bengaluru, India</text></g>
+<g class="later" style="animation-delay:2.5s"><text x="40" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b949e" text-anchor="start">LLM agents · RAG · MLOps · healthcare and pharma AI</text></g>
+<g class="later" style="animation-delay:2.9s"><rect x="40" y="208" width="196" height="28" rx="14" fill="none" stroke="#2dd4bf"/><text x="138" y="227" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#2dd4bf" text-anchor="middle"><tspan font-weight="700">8 yrs</tspan> production ML</text><rect x="246" y="208" width="160" height="28" rx="14" fill="none" stroke="#30363d"/><text x="326" y="227" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#c9d1d9" text-anchor="middle">Bengaluru, India</text></g>
 </svg>
