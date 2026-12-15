@@ -1,43 +1,65 @@
-"""Render the profile's stats cards as static SVGs in assets/.
+"""Render the profile's live cards in assets/, in dark and light versions.
 
-Reads public data from the GitHub REST API with the workflow's GITHUB_TOKEN
-(no other secrets) and writes assets/stats.svg and assets/languages.svg in the
-same dark style as the other profile cards. Run offline with --data FILE.json,
-where the file holds {"user": {...}, "repos": [...]} in the REST API's shape.
+Reads public data from the GitHub API with the workflow's GITHUB_TOKEN (no other
+secrets): the profile and repos from REST, and the contribution calendar from
+GraphQL. Writes:
+  assets/dashboard-dark.svg, assets/dashboard-light.svg  (animated activity dashboard)
+  assets/languages.svg, assets/languages-light.svg       (top languages by repo)
+If the contribution calendar can't be read, the dashboard files are left as they
+are and the run prints a warning, so the profile never shows an empty card.
+
+Run offline with --data FILE.json, where the file holds {"user": {...},
+"repos": [...], "calendar": {"totalContributions": N, "weeks": [...]}}.
 """
 import argparse, html, json, os, sys, urllib.request
 from collections import Counter
 
-BG, BORDER, TILE, FG, MUTED, ACC = '#0d1117', '#30363d', '#161b22', '#f0f6fc', '#8b949e', '#2dd4bf'
-BARS = ['#2dd4bf', '#58a6ff', '#a371f7', '#f0b72f', '#f778ba']
-SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
-MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import profile_art  # noqa: E402
+
+THEMES = profile_art.THEMES
+SANS, MONO = profile_art.SANS, profile_art.MONO
 W, H = 400, 214
 e = html.escape
+API = 'https://api.github.com'
+CALENDAR_QUERY = '''query($login: String!) { user(login: $login) { contributionsCollection {
+  contributionCalendar { totalContributions weeks { contributionDays {
+    date weekday contributionCount contributionLevel } } } } } }'''
 
 
-def get(url, token):
-    req = urllib.request.Request(url, headers={
-        'Accept': 'application/vnd.github+json',
-        'X-GitHub-Api-Version': '2022-11-28',
-        'User-Agent': 'profile-stats',
-        **({'Authorization': f'Bearer {token}'} if token else {}),
-    })
+def request(url, token, body=None):
+    headers = {'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28',
+               'User-Agent': 'profile-stats'}
+    if token:
+        headers['Authorization'] = f'Bearer {token}'
+    data = None
+    if body is not None:
+        data = json.dumps(body).encode()
+        headers['Content-Type'] = 'application/json'
+    req = urllib.request.Request(url, data=data, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
 
 def fetch(user, token):
-    api = 'https://api.github.com'
-    profile = get(f'{api}/users/{user}', token)
+    profile = request(f'{API}/users/{user}', token)
     repos, page = [], 1
     while True:
-        batch = get(f'{api}/users/{user}/repos?type=owner&per_page=100&page={page}', token)
+        batch = request(f'{API}/users/{user}/repos?type=owner&per_page=100&page={page}', token)
         repos += batch
         if len(batch) < 100:
             break
         page += 1
     return profile, repos
+
+
+def fetch_calendar(user, token):
+    if not token:
+        raise RuntimeError('GraphQL needs a token')
+    res = request(f'{API}/graphql', token, {'query': CALENDAR_QUERY, 'variables': {'login': user}})
+    if res.get('errors'):
+        raise RuntimeError(res['errors'][0].get('message', 'GraphQL error'))
+    return res['data']['user']['contributionsCollection']['contributionCalendar']
 
 
 def text(x, y, s, size, fill, bold=False, mono=False, anchor='start'):
@@ -46,69 +68,64 @@ def text(x, y, s, size, fill, bold=False, mono=False, anchor='start'):
             f'{wgt} fill="{fill}" text-anchor="{anchor}">{e(str(s))}</text>\n')
 
 
-def frame(title, body):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-            f'role="img" aria-label="{e(title)}">\n<title>{e(title)}</title>\n'
-            f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10" fill="{BG}" stroke="{BORDER}"/>\n{body}</svg>\n')
-
-
-def stats_svg(profile, repos):
-    own = [r for r in repos if not r.get('fork')]
-    items = [
-        ('Public repos', profile.get('public_repos', len(repos))),
-        ('Stars earned', sum(r.get('stargazers_count', 0) for r in own)),
-        ('Forks of my repos', sum(r.get('forks_count', 0) for r in own)),
-        ('Followers', profile.get('followers', 0)),
-    ]
-    b = text(24, 40, 'GitHub activity', 14, ACC, mono=True)
-    for i, (label, value) in enumerate(items):
-        x, y = 24 + (i % 2) * 180, 62 + (i // 2) * 66
-        b += f'<rect x="{x}" y="{y}" width="172" height="56" rx="8" fill="{TILE}"/>\n'
-        b += text(x + 14, y + 28, value, 22, FG, bold=True)
-        b += text(x + 14, y + 46, label, 12, MUTED)
-    b += text(24, H - 14, 'Refreshed daily by a GitHub Action', 11, MUTED, mono=True)
-    title = 'GitHub activity: ' + ', '.join(f'{v} {k.lower()}' for k, v in items)
-    return frame(title, b)
-
-
-def languages_svg(repos):
+def languages_svg(repos, c):
+    bars = [c['acc'], c['acc2'], c['acc3'], c['acc4'], '#f778ba' if c is THEMES['dark'] else '#bf3989']
     counts = Counter(r['language'] for r in repos if not r.get('fork') and r.get('language'))
     top = counts.most_common(5)
     total = sum(counts.values()) or 1
-    b = text(24, 40, 'Top languages by repo', 14, ACC, mono=True)
-    # stacked bar
+    b = text(24, 40, 'Top languages by repo', 14, c['acc'], mono=True)
     x, bw = 24, W - 48
     b += f'<clipPath id="bar"><rect x="24" y="56" width="{bw}" height="10" rx="5"/></clipPath>\n<g clip-path="url(#bar)">\n'
-    b += f'<rect x="24" y="56" width="{bw}" height="10" fill="{TILE}"/>\n'
+    b += f'<rect x="24" y="56" width="{bw}" height="10" fill="{c["bg2"]}"/>\n'
     for i, (lang, n) in enumerate(top):
         w = bw * n / total
-        b += f'<rect x="{x:.1f}" y="56" width="{w:.1f}" height="10" fill="{BARS[i]}"/>\n'
+        b += f'<rect x="{x:.1f}" y="56" width="{w:.1f}" height="10" fill="{bars[i]}"/>\n'
         x += w
     b += '</g>\n'
     for i, (lang, n) in enumerate(top):
         y = 92 + i * 22
-        b += f'<circle cx="30" cy="{y - 4}" r="5" fill="{BARS[i]}"/>\n'
-        b += text(44, y, lang, 13, FG)
-        b += text(W - 24, y, f'{n} repo{"s" if n != 1 else ""} · {100 * n / total:.0f}%', 12, MUTED, mono=True, anchor='end')
+        b += f'<circle cx="30" cy="{y - 4}" r="5" fill="{bars[i]}"/>\n'
+        b += text(44, y, lang, 13, c['fg'])
+        b += text(W - 24, y, f'{n} repo{"s" if n != 1 else ""} · {100 * n / total:.0f}%', 12, c['muted'], mono=True, anchor='end')
     title = 'Top languages by repo: ' + ', '.join(f'{l} {n}' for l, n in top)
-    return frame(title, b)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
+            f'role="img" aria-label="{e(title)}">\n<title>{e(title)}</title>\n'
+            f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10" fill="{c["bg"]}" stroke="{c["border"]}"/>\n{b}</svg>\n')
+
+
+def write(path, content):
+    with open(path, 'w') as f:
+        f.write(content)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--user', default=os.environ.get('GITHUB_REPOSITORY_OWNER', 'Shubh-kr'))
-    ap.add_argument('--data', help='offline JSON with "user" and "repos"')
+    ap.add_argument('--data', help='offline JSON with "user", "repos" and "calendar"')
     ap.add_argument('--out', default='assets')
     a = ap.parse_args()
+    token = os.environ.get('GITHUB_TOKEN')
     if a.data:
         d = json.load(open(a.data))
-        profile, repos = d['user'], d['repos']
+        profile, repos, calendar = d['user'], d['repos'], d.get('calendar')
     else:
-        profile, repos = fetch(a.user, os.environ.get('GITHUB_TOKEN'))
+        profile, repos = fetch(a.user, token)
+        try:
+            calendar = fetch_calendar(a.user, token)
+        except Exception as err:  # keep the last good dashboard
+            print(f'::warning::Could not read the contribution calendar, keeping the old dashboard: {err}')
+            calendar = None
     os.makedirs(a.out, exist_ok=True)
-    for name, content in [('stats.svg', stats_svg(profile, repos)), ('languages.svg', languages_svg(repos))]:
-        open(os.path.join(a.out, name), 'w').write(content)
-    print(f'wrote stats for {len(repos)} repos', file=sys.stderr)
+    write(os.path.join(a.out, 'languages.svg'), languages_svg(repos, THEMES['dark']))
+    write(os.path.join(a.out, 'languages-light.svg'), languages_svg(repos, THEMES['light']))
+    if calendar:
+        weeks = [w['contributionDays'] for w in calendar['weeks']][-52:]
+        stats = {'total': calendar['totalContributions'], 'repos': profile.get('public_repos', len(repos)),
+                 'followers': profile.get('followers', 0)}
+        for mode in ('dark', 'light'):
+            write(os.path.join(a.out, f'dashboard-{mode}.svg'), profile_art.dashboard(THEMES[mode], weeks, stats))
+        print(f'wrote dashboard: {stats}', file=sys.stderr)
+    print(f'wrote languages for {len(repos)} repos', file=sys.stderr)
 
 
 if __name__ == '__main__':
