@@ -4,7 +4,7 @@
 <rect x="0.5" y="0.5" width="839" height="319" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <g class="fade"><text x="40" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#1f2328" text-anchor="start">Shubham Kumar</text></g>
 <g class="fade" style="animation-delay:.2s"><text x="40" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#59636e" text-anchor="start">AI &amp; Data Science Engineer II · Deloitte · Bengaluru</text></g>
-<g class="fade" style="animation-delay:.3s"><circle cx="644" cy="47" r="5" fill="#2da44e"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="800" y="52" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#59636e" text-anchor="end">live · updated daily</text></g>
+<g class="fade" style="animation-delay:.3s"><circle cx="626" cy="47" r="5" fill="#2da44e"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="800" y="52" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#59636e" text-anchor="end">live · updated daily</text></g>
 <text x="40" y="106" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#0f766e" text-anchor="start">contributions · last 12 months (sample in this mockup)</text>
 <rect class="cell d0" x="40.0" y="118.0" width="12" height="12" rx="2" fill="#2da44e"/>
 <rect class="cell d1" x="40.0" y="132.6" width="12" height="12" rx="2" fill="#eff2f5"/>
